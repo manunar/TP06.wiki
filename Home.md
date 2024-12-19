@@ -38,7 +38,7 @@ Pour combiner l'affichage progressif et l'enregistrement dans un fichier.
 
 Pour voir le fonctionnement du script en action, vous pouvez consulter la vidéo suivante, où nous montrons l'exécution du script et l'interprétation des résultats :
 
-- **[Vidéo de démonstration du script traceroute en Python](https://votre-lien-video.com)**
+- **[Vidéo de démonstration du script traceroute en Python](https://ephec-my.sharepoint.com/personal/he202422_students_ephec_be/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhe202422_students_ephec_be%2FDocuments%2F2024-12-19%2020-45-55%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E53e7ff8c-5215-4dac-bc68-3e41a1db8de1)**
 
 
 ## **Utilisation de l'IA Générative**
